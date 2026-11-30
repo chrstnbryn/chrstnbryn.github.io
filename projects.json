@@ -1,0 +1,152 @@
+[
+  {
+    "title": "Agro Ticketing System",
+    "summary": "Flutter client and C# API repositories for an agro ticketing system.",
+    "repositories": ["agro-ticketing-system", "agro-ticketing-system-web-api"]
+  },
+  {
+    "title": "Ammuen",
+    "summary": "A Flutter application repository for the Ammuen project.",
+    "repositories": ["ammuen_flutter"]
+  },
+  {
+    "title": "Catering Reservation API",
+    "summary": "The API repository for a catering reservation system.",
+    "repositories": ["catering_reservation_web_api"]
+  },
+  {
+    "title": "Cater Match",
+    "summary": "Mobile and web Flutter application repositories for Cater Match.",
+    "repositories": ["cater_match_flutter", "cater_match_web_flutter"]
+  },
+  {
+    "title": "Check Voucher Systems",
+    "summary": "Flutter and React frontends for check voucher workflows. The Flutter app includes role-based access and PDF export.",
+    "repositories": ["check-voucher-management-system", "check_voucher_system"]
+  },
+  {
+    "title": "Cock Match Maker",
+    "summary": "Flutter application and C# API repositories for the Cock Match Maker project.",
+    "repositories": ["cock_match_maker", "cock_matcher_web_api"]
+  },
+  {
+    "title": "DevTrack",
+    "summary": "Flutter client and C# API repositories for DevTrack.",
+    "repositories": ["DevTrack", "devtrack-web-api"]
+  },
+  {
+    "title": "Document Routing & Tracking",
+    "summary": "A Flutter and ASP.NET Core system for QR routing slips, validated hand-offs, document custody, and deadline tracking.",
+    "repositories": ["document-routing-and-tracking-system", "document-routing-and-tracking-system-web-api"]
+  },
+  {
+    "title": "Document Management System",
+    "summary": "Flutter client and C# API repositories for document management.",
+    "repositories": ["document_management_system", "document_management_system_web_api"]
+  },
+  {
+    "title": "Egg Inventory Management",
+    "summary": "A responsive Flutter web client and ASP.NET Core API for chicken-egg inventory, movements, valuation, and offline replay.",
+    "repositories": ["egg-inventory-management-system", "egg-inventory-management-system-web-api"]
+  },
+  {
+    "title": "Enterprise Accounting",
+    "summary": "Flutter web and ASP.NET Core repositories for a multi-company accounting workspace, including intercompany funding flows.",
+    "repositories": ["enterprise_accounting_management_system", "enterprise_accounting_management_system_web_api"]
+  },
+  {
+    "title": "Enterprise Service Desk",
+    "summary": "A Flutter and ASP.NET Core service desk for requests, approvals, service levels, dashboards, and configurable workflows.",
+    "repositories": ["enterprise_service_desk_and_ticketing_system", "enterprise_service_desk_and_ticketing_system_web_api"]
+  },
+  {
+    "title": "Forseeg",
+    "summary": "A Flutter application repository for the Forseeg project.",
+    "repositories": ["forseeg"]
+  },
+  {
+    "title": "Happy Valentines",
+    "summary": "A standalone JavaScript project with a Valentine theme.",
+    "repositories": ["happy_valentines"]
+  },
+  {
+    "title": "Human Resource Information System",
+    "summary": "Flutter client and C# API repositories for an HR information system.",
+    "repositories": ["human-resource-information-system", "human-resource-information-system-web-api"]
+  },
+  {
+    "title": "Hydrophonics Web",
+    "summary": "A Flutter web application repository for the Hydrophonics project.",
+    "repositories": ["hydrophonics-web"]
+  },
+  {
+    "title": "iCheck",
+    "summary": "Flutter application and C# API repositories for iCheck.",
+    "repositories": ["icheck", "icheck_web_api"]
+  },
+  {
+    "title": "Inventory & Asset Management",
+    "summary": "A responsive Flutter and ASP.NET Core platform for stock, serialized assets, custody, transfers, maintenance, and QR/barcode work.",
+    "repositories": ["inventory_management_system", "inventory_management_system_web_api"]
+  },
+  {
+    "title": "Job Portal",
+    "summary": "A Flutter application repository for a job portal.",
+    "repositories": ["job_portal"]
+  },
+  {
+    "title": "KPAP",
+    "summary": "Flutter web client and C# API repositories for the KPAP project.",
+    "repositories": ["kpap_web", "kpap_web_api"]
+  },
+  {
+    "title": "MIS Online Forms Management",
+    "summary": "A Flutter web admin and .NET API for online form templates and submissions.",
+    "repositories": ["mis-online-forms-management-system", "mis-online-forms-management-system-web-api"]
+  },
+  {
+    "title": "MIS Ticketing System",
+    "summary": "Flutter client and C# API repositories for MIS ticketing.",
+    "repositories": ["mis-ticketing-system", "mis-ticketing-system-web-api"]
+  },
+  {
+    "title": "MMSU Job Recommendation",
+    "summary": "Flutter application and C# API repositories for an MMSU job recommendation system.",
+    "repositories": ["mmsu_job_recommendation_system", "mmsu_job_recommendation_system_api"]
+  },
+  {
+    "title": "MMSU Online Document Request",
+    "summary": "Flutter application and C# API repositories for online document requests at MMSU.",
+    "repositories": ["mmsu_online_document_request", "mmsu_online_document_request_api"]
+  },
+  {
+    "title": "Park Plus",
+    "summary": "Mobile and web Flutter application repositories for Park Plus.",
+    "repositories": ["park_plus_mobile", "park_plus_web"]
+  },
+  {
+    "title": "Psychology Experiment Builder",
+    "summary": "Flutter application and C# API repositories for the Psychology Experiment Builder project.",
+    "repositories": ["psychology_experiment_builder", "psychology_experiment_builder_api"]
+  },
+  {
+    "title": "DSD Realtor / Terra Vale",
+    "summary": "A Flutter property portfolio and .NET API for searchable listings, inquiries, share pages, and a protected content studio.",
+    "repositories": ["real_estate", "real_estate_web_api"]
+  },
+  {
+    "title": "Retail POS & Inventory",
+    "summary": "A Flutter and ASP.NET Core retail workspace for checkout, stock, purchasing, reporting, and offline sale synchronization.",
+    "repositories": ["retail_pos_and_inventory_management_system", "retail_pos_and_inventory_management_system_web_api"]
+  },
+  {
+    "title": "Vroom API",
+    "summary": "A C# API repository for the Vroom project.",
+    "repositories": ["vroom_web_api"]
+  },
+  {
+    "title": "Vrooooom",
+    "summary": "Mobile, web, and API repositories for the Vrooooom project.",
+    "repositories": ["vrooooom_mobile", "vrooooom_web", "vrooooom_web_api"]
+  }
+]
